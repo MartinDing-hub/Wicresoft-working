@@ -1,0 +1,1 @@
+curl --location --request POST 'https://eastasia.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=zh-CN' --header 'Ocp-Apim-Subscription-Key: {Subscription_Key}' --header 'Content-Type: audio/aac' --data-binary @pudu_audio_2025-03-06_20-10-56_DUI_vad.aac
